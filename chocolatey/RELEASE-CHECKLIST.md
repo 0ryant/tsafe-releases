@@ -15,5 +15,8 @@ Before publishing a package:
 - [ ] Update the package version and release URLs together.
 - [ ] Confirm the archive URL and SHA-256 checksum in `tools/chocolateyinstall.ps1`.
 - [ ] Run the local gate and review its generated package contents.
-- [ ] Wait for the GitHub Actions Chocolatey release gate to pass on the PR.
+- [ ] Manually run the GitHub Actions **Chocolatey release gate** for the reviewed
+      branch. Record the run URL and verify its resolved source SHA matches the
+      reviewed commit. The workflow is `workflow_dispatch` only; opening a PR or
+      pushing a commit does not run it.
 - [ ] Publish only the `.nupkg` produced from the reviewed commit.
