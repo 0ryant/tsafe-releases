@@ -4,6 +4,8 @@ Release qualification is in progress. The final source commit, release date,
 artifact hashes, signatures and channel availability are pending. These notes
 do not announce a published 4.3.0 release. Follow the
 [rollout checklist](../4.3.0-rollout-draft.md) for the remaining delivery checks.
+The [full 4.2-to-4.3 comparison](../4.2.0-to-4.3.0.md) is also a draft,
+not a release or installation announcement.
 
 ## MCP compatibility fix
 
