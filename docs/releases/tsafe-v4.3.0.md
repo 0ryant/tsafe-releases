@@ -47,7 +47,13 @@ ARM execution remains open. Intel macOS passed vault smoke but failed the
 positive MCP execution check because its opened-executable launch backend is
 unsupported. There is no Mac candidate archive from this run. Four Mac refusal
 cases and 28 Android JVM fixtures passed; neither establishes production mobile
-or positive Mac support. iOS qualification is still running.
+or positive Mac support. The iOS witness job passed 49 Swift fixture tests and
+50 Rust-linked Swift tests on an Intel Mac, and compiled/linked an unsigned
+x86_64 iOS Simulator app. The app was not executed; this does not establish
+physical-device custody, production provisioning or store distribution.
+
+The ADO run finished failed: seven jobs succeeded, and the Mac positive runtime
+job failed. Passing individual jobs does not make the whole run green.
 
 The unsigned draft files do not establish final installed behavior, package
 signatures, complete program qualification or a published channel. Keep the
