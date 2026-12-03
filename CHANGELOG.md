@@ -3,6 +3,17 @@
 All public distribution changes are recorded here. Each published release also
 has a release note and a version comparison in `docs/releases/` and `docs/`.
 
+## Unreleased - 4.3.0 preparation
+
+- Added [draft release notes](docs/releases/tsafe-v4.3.0.md), the
+  [4.2-to-4.3 comparison](docs/4.2.0-to-4.3.0.md) and the
+  [candidate inventory](docs/4.3.0-rollout-draft.md), now tracking source
+  `4e38ae6d60c4ab2189d78d711458d826feac91c3` with ADO run 1253 qualification
+  pending. The planned unsigned draft has ten files; its signed final
+  attachment set has eleven. Channel availability and signatures remain pending.
+- Clarified archive formats and the existing APT amd64/arm64 installation label.
+  Published 4.2.0 remains the installation and rollback baseline.
+
 ## 4.2.0 — 2026-09-20
 
 **Theme: safer secret delivery, modern MCP compatibility, signed Linux channels,

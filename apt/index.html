@@ -4,7 +4,7 @@
 <p>A signed third-party APT repository for <strong>tsafe</strong>, a local-first
 secrets runtime. This is <em>not</em> the official Ubuntu archive — you add it
 manually, the same way you would Docker's or Chrome's repo.</p>
-<h2>Install (Debian/Ubuntu, amd64)</h2>
+<h2>Install (Debian/Ubuntu, amd64 + arm64)</h2>
 <pre>sudo install -m0755 -d /etc/apt/keyrings
 curl -fsSL https://0ryant.github.io/tsafe-releases/apt/tsafe-archive-keyring.gpg | sudo tee /etc/apt/keyrings/tsafe.gpg &gt;/dev/null
 echo "deb [signed-by=/etc/apt/keyrings/tsafe.gpg] https://0ryant.github.io/tsafe-releases/apt stable main" | sudo tee /etc/apt/sources.list.d/tsafe.list &gt;/dev/null
