@@ -30,11 +30,27 @@ this bug, including the compatibility tests and release-proof checks. See
   opening the vault or materializing secret values.
 - Packaged app discovery and skills bind to the four executables actually
   shipped in the `default-core-full` bundle.
+- External rotation retains an unknown outcome if the helper's diagnostic
+  output cannot be collected completely.
+- Android checkpoint updates preserve the original slot bytes for the
+  comparison that guards replacement.
+
+New team YubiKey custody and physical-token qualification are scheduled for
+4.4.
 
 See the [comparison](../4.2.0-to-4.3.0.md) for feature boundaries and migration
 details. These describe candidate behavior, not public channel availability.
 
-## Current qualification
+## Source qualification
+
+The revised candidate passed the maintained source-quality and Android JVM
+jobs in [ADO run 1254](https://dev.azure.com/0ryant/63295fa7-ab4b-40db-b9b8-a235308aaa6b/_build/results?buildId=1254).
+The run covered 666 Python tests (9 skipped) and 2,473 passing Rust tests
+(37 ignored), with zero failures. All 58 Android JVM tests passed across the
+signed handoff and checkpoint-controller suites. Device qualification and
+release archive builds remain pending.
+
+## Earlier binary draft
 
 Candidate source `4e38ae6d60c4ab2189d78d711458d826feac91c3` passed the
 source-quality job in [ADO run 1253](https://dev.azure.com/0ryant/63295fa7-ab4b-40db-b9b8-a235308aaa6b/_build/results?buildId=1253):
