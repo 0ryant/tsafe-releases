@@ -15,13 +15,15 @@ and the [release checklist](RELEASE-CHECKLIST.md) before using or publishing a c
 ## 4.3 preparation - unreleased
 
 The current delivery candidate is source
-`4e38ae6d60c4ab2189d78d711458d826feac91c3`; qualification in ADO run 1253
-is pending. Read the [draft release notes](docs/releases/tsafe-v4.3.0.md),
+`4e38ae6d60c4ab2189d78d711458d826feac91c3`. In [ADO run 1253](https://dev.azure.com/0ryant/63295fa7-ab4b-40db-b9b8-a235308aaa6b/_build/results?buildId=1253),
+source quality, Windows and Linux builds passed. Read the [draft release notes](docs/releases/tsafe-v4.3.0.md),
 [4.2-to-4.3 comparison](docs/4.2.0-to-4.3.0.md) and
 [candidate inventory](docs/4.3.0-rollout-draft.md#current-43-candidate-inventory---unreleased).
 The selected build targets are Windows x86_64, Linux x86_64, Linux aarch64
-and Intel macOS. Their artifacts and platform qualification remain pending;
-this selection makes no Apple Silicon or positive macOS strict-containment claim.
+and Intel macOS. Verified unsigned Windows and Linux candidate files are being
+staged; Linux aarch64 is a cross-build. Intel macOS failed its positive MCP
+runtime check and has no candidate archive. Installed, signing and remaining
+program qualification are open; this is not a whole-run or release pass.
 Published 4.2.0 remains the installation baseline below.
 
 ## Install

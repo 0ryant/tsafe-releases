@@ -19,5 +19,36 @@ Thanks to [TheJostler](https://github.com/TheJostler) for reporting and fixing
 this bug, including the compatibility tests and release-proof checks. See
 [the original report](https://github.com/0ryant/tsafe-releases/issues/5).
 
-The remaining release highlights and platform/channel qualification results
-will be completed against the final candidate before publication.
+## Candidate changes
+
+- V4 encrypts vault names, tags, secret timestamps and history metadata as well
+  as values. Older vaults upgrade on the first successful write; retain the
+  pinned pre-upgrade snapshot for downgrade recovery because 4.2 cannot read V4.
+- Imports have bounded parsing, value-redacted plans, explicit duplicate policy
+  and a single-save path. Invalid or unsupported input refuses before mutation.
+- `tsafe compose plan` and `check` resolve typed configuration overlays without
+  opening the vault or materializing secret values.
+- Packaged app discovery and skills bind to the four executables actually
+  shipped in the `default-core-full` bundle.
+
+See the [comparison](../4.2.0-to-4.3.0.md) for feature boundaries and migration
+details. These describe candidate behavior, not public channel availability.
+
+## Current qualification
+
+Candidate source `4e38ae6d60c4ab2189d78d711458d826feac91c3` passed the
+source-quality job in [ADO run 1253](https://dev.azure.com/0ryant/63295fa7-ab4b-40db-b9b8-a235308aaa6b/_build/results?buildId=1253):
+664 Python tests (9 skipped), and 2,471 top-level Rust tests passed with
+35 ignored and no failures. The Rust total includes all 91 MCP tests.
+
+Windows and Linux x86_64 candidate archives passed native vault and MCP smoke
+checks. Linux aarch64 packages were cross-built and statically checked; native
+ARM execution remains open. Intel macOS passed vault smoke but failed the
+positive MCP execution check because its opened-executable launch backend is
+unsupported. There is no Mac candidate archive from this run. Four Mac refusal
+cases and 28 Android JVM fixtures passed; neither establishes production mobile
+or positive Mac support. iOS qualification is still running.
+
+The unsigned draft files do not establish final installed behavior, package
+signatures, complete program qualification or a published channel. Keep the
+existing 4.2.0 installation baseline until promotion is complete.
