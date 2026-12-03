@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'
 
-# tsafe 4.2.0, default-core-full stack (tsafe, tsafe-ui, tsafe-agent, tsafe-mcp),
-# downloaded from the GitHub Release for tag tsafe-v4.2.0 and verified by SHA-256.
+# tsafe 4.3.0, default-core-full stack (tsafe, tsafe-ui, tsafe-agent, tsafe-mcp),
+# downloaded from the GitHub Release for tag tsafe-v4.3.0 and verified by SHA-256.
 # The binaries are not code-signed; see the release page for what is and is not claimed.
 
 $packageName = 'tsafe'
 $toolsDir    = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
-$url64       = 'https://github.com/0ryant/tsafe-releases/releases/download/tsafe-v4.2.0/tsafe-4.2.0-default-core-full-x86_64-pc-windows-msvc.zip'
-$checksum64  = '9c50dbb751bd2272993d0d08db6fc31d6890e84c2c181927e3a78f7f8a5a6a53'
+$url64       = 'https://github.com/0ryant/tsafe-releases/releases/download/tsafe-v4.3.0/tsafe-4.3.0-default-core-full-x86_64-pc-windows-msvc.zip'
+$checksum64  = '395b7af8d9ebb10511d22a61377e62636f521b3356b6188c71ab8cb15af54462'
 
 $packageArgs = @{
   packageName    = $packageName
