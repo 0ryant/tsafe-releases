@@ -12,6 +12,20 @@ public on crates.io.
 Read the [full changelog](CHANGELOG.md), the [4.1.0 to 4.2.0 comparison](docs/4.1.0-to-4.2.0.md),
 and the [release checklist](RELEASE-CHECKLIST.md) before using or publishing a channel.
 
+## 4.3 preparation - unreleased
+
+The current delivery candidate is source
+`4e38ae6d60c4ab2189d78d711458d826feac91c3`. In [ADO run 1253](https://dev.azure.com/0ryant/63295fa7-ab4b-40db-b9b8-a235308aaa6b/_build/results?buildId=1253),
+source quality, Windows and Linux builds passed. Read the [draft release notes](docs/releases/tsafe-v4.3.0.md),
+[4.2-to-4.3 comparison](docs/4.2.0-to-4.3.0.md) and
+[candidate inventory](docs/4.3.0-rollout-draft.md#current-43-candidate-inventory---unreleased).
+The selected build targets are Windows x86_64, Linux x86_64, Linux aarch64
+and Intel macOS. Verified unsigned Windows and Linux candidate files are being
+staged; Linux aarch64 is a cross-build. Intel macOS failed its positive MCP
+runtime check and has no candidate archive. Installed, signing and remaining
+program qualification are open; this is not a whole-run or release pass.
+Published 4.2.0 remains the installation baseline below.
+
 ## Install
 
 From source, any platform with a Rust toolchain:
@@ -65,9 +79,11 @@ From a compiled archive: pick the release for the tag you want under
 
 ## What a release contains
 
-- `tsafe-<version>-default-core-full-<target>.zip` — the `default-core-full`
-  stack: `tsafe` (CLI), `tsafe-ui` (terminal UI), `tsafe-agent` (session
-  agent), `tsafe-mcp` (bound-contract MCP server), plus manpages.
+- Windows archives use `tsafe-<version>-default-core-full-<target>.zip`;
+  Unix archives use `tsafe-<version>-default-core-full-<target>.tar.gz`.
+  The stack contains `tsafe` (CLI), `tsafe-ui` (terminal UI), `tsafe-agent`
+  (session agent), `tsafe-mcp` (bound-contract MCP server), plus manpages.
+  The unreleased 4.3 target selection is listed separately above.
 - `SHA256SUMS.txt` — SHA-256 of every asset above.
 
 ## What is and is not claimed
