@@ -12,6 +12,8 @@ public on crates.io.
 Read the [full changelog](CHANGELOG.md), the [4.1.0 to 4.2.0 comparison](docs/4.1.0-to-4.2.0.md),
 and the [release checklist](RELEASE-CHECKLIST.md) before using or publishing a channel.
 
+See the [4.3.3 upgrade and agent setup guide](docs/releases/tsafe-v4.3.3.md) for vault migration and skills.
+
 ## Install
 
 From source, any platform with a Rust toolchain:
