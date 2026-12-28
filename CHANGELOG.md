@@ -3,6 +3,36 @@
 All public distribution changes are recorded here. Each published release also
 has a release note and a version comparison in `docs/releases/` and `docs/`.
 
+## 4.3.3 - Unreleased
+
+<!-- At publication, replace Unreleased with the confirmed date and add the exact
+release URL and signed checksum link. List each channel only after reading back
+its published version. Remove this note once the comparison and guide agree. -->
+
+- The first successful write upgrades older vaults to schema v4, encrypts
+  secret names and inventory metadata, and saves a pinned rollback snapshot.
+  Review authenticated generation sync before migrating a legacy Git-sync vault.
+- `tsafe init` offers profile-level automation and HTTPS policy choices.
+  `tsafe set` keeps its masked value prompt in an eligible terminal even when
+  `TSAFE_PASSWORD` supplies the vault password. CI and explicitly noninteractive
+  sessions continue to suppress the prompt. Windows quick-unlock enrollment
+  supports masked vault-password entry.
+- Added software hybrid team-vault custody, authenticated generation sync v2,
+  and opt-in hybrid RunEvidence verification. Supported direct clients and
+  pinned Git SSH can require hybrid transport with compatible peers. Revoke
+  an exposed credential at its issuer. YubiKey custody is planned for 4.4.
+- Added packaged skills and two offline MCP setup checks. The provenance
+  check shows the selected companion executable and SHA-256. The catalog
+  check validates a pinned authority catalog before server startup. Thanks
+  to [TheJostler](https://github.com/TheJostler) for the MCP tool-list cache fix.
+- The four-tool distribution targets Windows x64 and Linux x64 and ARM64.
+  DEBs require `libc6` 2.39 or newer, and RPMs require glibc 2.39 or newer.
+  Native macOS qualification remains open. Check the relevant public channel
+  for availability before installing.
+
+See [the 4.2.0 to 4.3.3 comparison](docs/4.2.0-to-4.3.3.md) and
+[the 4.3.3 upgrade and agent setup guide](docs/releases/tsafe-v4.3.3.md).
+
 ## 4.2.0 — 2026-09-20
 
 **Theme: safer secret delivery, modern MCP compatibility, signed Linux channels,

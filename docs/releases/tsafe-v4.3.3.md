@@ -1,8 +1,11 @@
 # Get started with tsafe 4.3.3
 
+See the [4.2.0 to 4.3.3 comparison](../4.2.0-to-4.3.3.md) for distribution
+scope, compatibility changes, and how the security features are qualified.
+
 ## Install the four-tool bundle
 
-Check the [release page](https://github.com/0ryant/tsafe-releases/releases) for the assets and channels published for 4.3.3. The default bundle contains `tsafe`, `tsafe-ui`, `tsafe-agent`, and `tsafe-mcp`. It has a Windows x64 ZIP and Linux x64 and ARM64 tarballs, DEBs, and RPMs. The package upgrade tests covered Ubuntu 24.04 and Fedora 44. The DEB and RPM packages require glibc 2.39 or later.
+Check the [release page](https://github.com/0ryant/tsafe-releases/releases) for assets published for 4.3.3 and check each package manager for the exact version. The default bundle contains `tsafe`, `tsafe-ui`, `tsafe-agent`, and `tsafe-mcp`. The distribution targets a Windows x64 ZIP and Linux x64 and ARM64 tarballs, DEBs, and RPMs. The Linux upgrade matrix uses Ubuntu 24.04 and Fedora 44. DEBs require `libc6` 2.39 or newer, and RPMs require glibc 2.39 or newer.
 
 For an archive, compare the signing key fingerprint with the trusted release information. Then verify the detached signature with `gpg --verify SHA256SUMS.txt.asc SHA256SUMS.txt` and compare the selected file's SHA-256. On Windows, use `Get-FileHash -Algorithm SHA256 <path>`. On Linux, use `sha256sum <path>`. For a package manager, check that its index lists 4.3.3 before upgrading. Older binaries installed through another channel can still take precedence on PATH.
 
