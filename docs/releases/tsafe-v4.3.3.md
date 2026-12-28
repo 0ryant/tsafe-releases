@@ -72,6 +72,18 @@ tsafe --profile work mcp config codex --name tsafe-work --contract example --wor
 
 Review the generated config and the exact `tsafe-mcp` executable it resolves. Start with `tsafe_mcp_status` to confirm the binding. Preview the operation with `show_exec_plan`, then use `run_contract_command` for a reviewed target. Unbound command execution defaults to denial. Review and configure the allowed targets before migrating a legacy setup. For several pre-reviewed bindings, use the startup-validated, digest-pinned catalog and supply opaque IDs through the operator. Keep secrets out of command output.
 
+## Diagnose MCP setup
+
+~~~text
+tsafe mcp doctor --provenance --json
+tsafe mcp doctor --provenance --expected-sha256 <approved-binary-sha256> --json
+tsafe mcp catalog-check --authority-catalog "<absolute-catalog-path>" --authority-catalog-sha256 <approved-catalog-sha256> --json
+~~~
+
+Use the provenance check to see which companion the tsafe CLI resolves before launching the host. It reports the path, selection source, and SHA-256. Compare it with an approved digest to catch a stale copy. A host running with a different PATH needs its own resolution check.
+
+Use the catalog check before enabling the opaque broker. It validates the digest, schema, and local bindings without opening vaults or starting MCP. A clean result covers the pinned content and its local references. Server startup still checks the live environment.
+
 ## Team vaults and credential exposure
 
 Software hybrid custody supports rotating the vault data-encryption key when a member is removed. Rotate or revoke exposed credentials at their issuing services. A copied or decrypted value can remain with a former holder after a vault membership change. Verify that the issuer rejects the old credential and accepts its replacement. Physical YubiKey custody is planned for 4.4.
