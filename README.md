@@ -18,10 +18,12 @@ covers vault migration and skills.
 
 ## Install
 
-From source, any platform with a Rust toolchain:
+For a Cargo install, check the registry for your chosen version and the
+[release guide](docs/releases/tsafe-v4.3.3.md) for the required Rust toolchain.
+To install the current published CLI:
 
 ```
-cargo install tsafe-cli --version 4.2.0 --locked
+cargo install tsafe-cli --locked
 ```
 
 **apt (Debian/Ubuntu, amd64 + arm64)** — signed repository:
@@ -33,7 +35,7 @@ echo "deb [signed-by=/etc/apt/keyrings/tsafe.gpg] https://0ryant.github.io/tsafe
 sudo apt update && sudo apt install tsafe
 ```
 
-**Fedora / DNF (4.2.0)** — the signed RPM channel is available for x86_64 and
+**Fedora / DNF** — the signed RPM channel is available for x86_64 and
 aarch64. It is hosted here as a third-party repository, not in Fedora's own
 package collection.
 See [RPM channel requirements and Cargo migration](rpm/README.md). Existing
@@ -63,16 +65,17 @@ Other channels: **Chocolatey** (`choco install tsafe`) is published. **Homebrew*
 Maintainers should run the [Chocolatey release checklist](chocolatey/RELEASE-CHECKLIST.md)
 before publishing a package.
 
-From a compiled archive: pick the release for the tag you want under
-**Releases**, download the archive for your platform, verify it against
-`SHA256SUMS.txt` from the same release, and put the binaries on your `PATH`.
+For a compiled archive, pick the release tag and download the archive for
+your platform. Verify the authenticity of its checksum manifest and the
+selected archive's digest before adding the binaries to your `PATH`.
 
 ## What a release contains
 
-- `tsafe-<version>-default-core-full-<target>.zip` — the `default-core-full`
+- `tsafe-<version>-default-core-full-<target>.zip` or `.tar.gz` — the `default-core-full`
   stack: `tsafe` (CLI), `tsafe-ui` (terminal UI), `tsafe-agent` (session
   agent), `tsafe-mcp` (bound-contract MCP server), plus manpages.
-- `SHA256SUMS.txt` — SHA-256 of every asset above.
+- `SHA256SUMS.txt` and `SHA256SUMS.txt.asc` — the release asset digests and
+  their detached signature.
 
 ## What is and is not claimed
 
@@ -87,9 +90,14 @@ native-install verification.
 
 ## Verify a download
 
-```
-sha256sum -c SHA256SUMS.txt
-```
+Download the same release's checksum manifest, detached signature and
+`RPM-GPG-KEY-tsafe`. Check the public key fingerprint against the trusted
+release fingerprint
+`4E5971C6925D9EEA1E029F9CF18C6833D9BC9623`. With the matching public key,
+verify the manifest using `gpg --verify SHA256SUMS.txt.asc SHA256SUMS.txt`.
+Compare your selected file's SHA-256 with the line bearing its exact
+filename. Use `Get-FileHash -Algorithm SHA256 <path>` on Windows,
+`sha256sum <path>` on Linux, or `shasum -a 256 <path>` on macOS.
 
 ## Issues
 
