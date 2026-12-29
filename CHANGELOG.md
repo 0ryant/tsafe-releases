@@ -25,10 +25,12 @@ its published version. Remove this note once the comparison and guide agree. -->
   check shows the selected companion executable and SHA-256. The catalog
   check validates a pinned authority catalog before server startup. Thanks
   to [TheJostler](https://github.com/TheJostler) for the MCP tool-list cache fix.
-- The four-tool distribution targets Windows x64 and Linux x64 and ARM64.
-  DEBs require `libc6` 2.39 or newer, and RPMs require glibc 2.39 or newer.
-  Native macOS qualification remains open. Check the relevant public channel
-  for availability before installing.
+- Updated the browser-extension build tooling's Forge dependency.
+- The four-tool bundle targets Windows x64, Linux x64 and ARM64, and
+  Apple Silicon macOS. Check the release notes for the native MCP and
+  package verification results. DEBs require
+  `libc6` 2.39 or newer, and RPMs require glibc 2.39 or newer.
+  Check the relevant public channel before installing.
 
 See [the 4.2.0 to 4.3.3 comparison](docs/4.2.0-to-4.3.3.md) and
 [the 4.3.3 upgrade and agent setup guide](docs/releases/tsafe-v4.3.3.md).

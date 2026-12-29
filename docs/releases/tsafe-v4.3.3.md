@@ -5,7 +5,7 @@ scope, compatibility changes, and how the security features are qualified.
 
 ## Install the four-tool bundle
 
-Check the [release page](https://github.com/0ryant/tsafe-releases/releases) for assets published for 4.3.3 and check each package manager for the exact version. The default bundle contains `tsafe`, `tsafe-ui`, `tsafe-agent`, and `tsafe-mcp`. The distribution targets a Windows x64 ZIP and Linux x64 and ARM64 tarballs, DEBs, and RPMs. The Linux upgrade matrix uses Ubuntu 24.04 and Fedora 44. DEBs require `libc6` 2.39 or newer, and RPMs require glibc 2.39 or newer.
+Check the [release page](https://github.com/0ryant/tsafe-releases/releases) for assets published for 4.3.3 and check each package manager for the exact version. The default bundle contains `tsafe`, `tsafe-ui`, `tsafe-agent`, and `tsafe-mcp`. The distribution targets a Windows x64 ZIP, Linux x64 and ARM64 tarballs, DEBs and RPMs, and an Apple Silicon macOS tarball. The Linux upgrade matrix uses Ubuntu 24.04 and Fedora 44. DEBs require `libc6` 2.39 or newer, and RPMs require glibc 2.39 or newer.
 
 For an archive, compare the signing key fingerprint with the trusted release information. Then verify the detached signature with `gpg --verify SHA256SUMS.txt.asc SHA256SUMS.txt` and compare the selected file's SHA-256. On Windows, use `Get-FileHash -Algorithm SHA256 <path>`. On Linux, use `sha256sum <path>`. For a package manager, check that its index lists 4.3.3 before upgrading. Older binaries installed through another channel can still take precedence on PATH.
 
@@ -74,6 +74,11 @@ tsafe --profile work mcp config codex --name tsafe-work --contract example --wor
 ~~~
 
 Review the generated config and the exact `tsafe-mcp` executable it resolves. Start with `tsafe_mcp_status` to confirm the binding. Preview the operation with `show_exec_plan`, then use `run_contract_command` for a reviewed target. Unbound command execution defaults to denial. Review and configure the allowed targets before migrating a legacy setup. For several pre-reviewed bindings, use the startup-validated, digest-pinned catalog and supply opaque IDs through the operator. Keep secrets out of command output.
+
+On Apple Silicon, bound execution requires an admitted native Mach-O
+executable. Use the bound tools to verify the command and working directory.
+The packaged Mac checks covered command timeout, cancellation, and
+cleanup after owner, observer and anchor loss.
 
 ## Diagnose MCP setup
 
