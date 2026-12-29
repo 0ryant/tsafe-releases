@@ -3,11 +3,9 @@
 All public distribution changes are recorded here. Each published release also
 has a release note and a version comparison in `docs/releases/` and `docs/`.
 
-## 4.3.3 - Unreleased
+## 4.3.3 - 2026-12-29
 
-<!-- At publication, replace Unreleased with the confirmed date and add the exact
-release URL and signed checksum link. List each channel only after reading back
-its published version. Remove this note once the comparison and guide agree. -->
+[Release assets](https://github.com/0ryant/tsafe-releases/releases/tag/tsafe-v4.3.3) · [SHA256SUMS.txt](https://github.com/0ryant/tsafe-releases/releases/download/tsafe-v4.3.3/SHA256SUMS.txt) · [Detached signature](https://github.com/0ryant/tsafe-releases/releases/download/tsafe-v4.3.3/SHA256SUMS.txt.asc)
 
 - The first successful write upgrades older vaults to schema v4, encrypts
   secret names and inventory metadata, and saves a pinned rollback snapshot.

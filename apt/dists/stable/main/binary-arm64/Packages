@@ -1,14 +1,14 @@
 Package: tsafe
-Version: 4.2.0-1
+Version: 4.3.3-1
 Architecture: arm64
 Maintainer: Ryan Tilcock <rytilcock@gmail.com>
-Installed-Size: 25541
+Installed-Size: 29357
 Depends: libc6 (>= 2.39), libgcc-s1, ca-certificates
-Filename: pool/main/t/tsafe/tsafe_4.2.0-1_arm64.deb
-Size: 13213202
-MD5sum: 1b1cc46b2e7de9a1ceda1a3dcbd36a64
-SHA1: ada2dfd9a1238d0ce318d7456eed4e0b0185d6cf
-SHA256: 7bd40c58116b04b1be6f0fb76edac17d16399bc57f465c53b31599b6374d0a46
+Filename: pool/main/t/tsafe/tsafe_4.3.3-1_arm64.deb
+Size: 14695800
+MD5sum: 9a9a932a8d50ce5612eb84c5ce28163f
+SHA1: d9c7e09f99e795e58117d22acd030b736fc2d3fc
+SHA256: 3751932bba8c8081b59862b4d8ad3ea8115002973f21eef5be40aaa25f4fb581
 Section: utils
 Priority: optional
 Homepage: https://github.com/0ryant/tsafe-releases

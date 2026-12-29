@@ -2,14 +2,14 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>tsafe</id>
-    <version>4.2.0</version>
+    <version>4.3.3</version>
     <packageSourceUrl>https://github.com/0ryant/tsafe-releases/tree/main/chocolatey</packageSourceUrl>
     <owners>0ryant</owners>
     <title>tsafe (Local-First Secrets Runtime)</title>
     <authors>ryan tilcock</authors>
     <projectUrl>https://github.com/0ryant/tsafe-releases</projectUrl>
     <projectSourceUrl>https://crates.io/crates/tsafe-cli</projectSourceUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/0ryant/tsafe-releases@8c92555a22606ad70de4339ab1452e254a6e3cc5/chocolatey/tsafe.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/0ryant/tsafe-releases@a8f93bee9070e9cc8c0f8ab4699165b355efe0db/chocolatey/tsafe.png</iconUrl>
     <licenseUrl>https://github.com/0ryant/tsafe-releases/blob/main/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <docsUrl>https://github.com/0ryant/tsafe-releases#readme</docsUrl>
@@ -19,13 +19,13 @@
     <description><![CDATA[
 tsafe is a local-first secrets runtime for developers. Credentials live in an encrypted local vault and are injected into the environment of the command you run (`tsafe exec`), so they never sit in shell history, `.env` files or a pasted token.
 
-This package installs the `default-core-full` stack from tsafe 4.2.0: `tsafe` (CLI), `tsafe-ui` (terminal UI), `tsafe-agent` (session agent) and `tsafe-mcp` (bound-contract MCP server for AI tools). The binaries are downloaded from the GitHub Release and verified by SHA-256.
+This package installs the `default-core-full` stack from tsafe 4.3.3: `tsafe` (CLI), `tsafe-ui` (terminal UI), `tsafe-agent` (session agent) and `tsafe-mcp` (bound-contract MCP server for AI tools). The binaries are downloaded from the GitHub Release and verified by SHA-256.
 
-The binaries are not code-signed. Linux and macOS are not covered by this package. Release notes and checksums: https://github.com/0ryant/tsafe-releases/releases/tag/tsafe-v4.2.0
+This package targets Windows x86_64 and ships unsigned executables. Release notes and checksums: https://github.com/0ryant/tsafe-releases/releases/tag/tsafe-v4.3.3
 
-The 4.2.0 package installs the signed-checksum-pinned Windows x86_64 archive.
+The 4.3.3 package installs the SHA-256-pinned Windows x86_64 archive.
 ]]></description>
-    <releaseNotes>https://github.com/0ryant/tsafe-releases/releases/tag/tsafe-v4.2.0</releaseNotes>
+    <releaseNotes>https://github.com/0ryant/tsafe-releases/releases/tag/tsafe-v4.3.3</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />

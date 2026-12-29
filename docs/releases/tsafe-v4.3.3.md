@@ -1,5 +1,7 @@
 # Get started with tsafe 4.3.3
 
+Source commit `c66381a8d9222c90bd817214d60f616418b8b3ce`. [Release assets](https://github.com/0ryant/tsafe-releases/releases/tag/tsafe-v4.3.3) · [SHA256SUMS.txt](https://github.com/0ryant/tsafe-releases/releases/download/tsafe-v4.3.3/SHA256SUMS.txt) · [Detached signature](https://github.com/0ryant/tsafe-releases/releases/download/tsafe-v4.3.3/SHA256SUMS.txt.asc)
+
 See the [4.2.0 to 4.3.3 comparison](../4.2.0-to-4.3.3.md) for distribution
 scope, compatibility changes, and how the security features are qualified.
 
@@ -97,3 +99,16 @@ Use the catalog check before enabling the opaque broker. It validates the digest
 Software hybrid custody supports rotating the vault data-encryption key when a member is removed. Rotate or revoke exposed credentials at their issuing services. A copied or decrypted value can remain with a former holder after a vault membership change. Verify that the issuer rejects the old credential and accepts its replacement. Physical YubiKey custody is planned for 4.4.
 
 Thanks to [TheJostler](https://github.com/TheJostler) for the MCP tool-list cache compatibility fix.
+
+## Signed release asset digests
+
+| Asset | SHA-256 |
+| --- | --- |
+| `tsafe-4.3.3-1.aarch64.rpm` | `48142ea6cfd35f4f283548eeddf8603c23581cade587020e395db12e60fe233f` |
+| `tsafe-4.3.3-1.x86_64.rpm` | `19ab9b3de36c39df37ec0eb11835c3759e9d0a0bd529d33f78fae847686a5c10` |
+| `tsafe-4.3.3-default-core-full-aarch64-apple-darwin.tar.gz` | `63bcd3cea59570ac52c25d289ceda5466a4e0c356f6cdcec85306c9dce46df92` |
+| `tsafe-4.3.3-default-core-full-aarch64-unknown-linux-gnu.tar.gz` | `8e0ec24dbf7573e7e54348ac3691a4b58217aeac2f90e9c581fb81338771a098` |
+| `tsafe-4.3.3-default-core-full-x86_64-pc-windows-msvc.zip` | `a167d925ef22fa59612aeccecf7936789186609bd8c84aadcfce51c38b75fdc8` |
+| `tsafe-4.3.3-default-core-full-x86_64-unknown-linux-gnu.tar.gz` | `e585ac0cd1f62ad979d54f27ed447322ec00709fe1b2a9100caf56a1b0d1835f` |
+| `tsafe_4.3.3-1_amd64.deb` | `a578112c162aef121cc8e7952b5b7827e069a85d07f8db21282b89c0ec70705e` |
+| `tsafe_4.3.3-1_arm64.deb` | `3751932bba8c8081b59862b4d8ad3ea8115002973f21eef5be40aaa25f4fb581` |
